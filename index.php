@@ -3,8 +3,11 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nexis Web Solutions - Studio Rekayasa Perangkat Lunak & Web</title>
-    
+    <title>Nexis Web Solutions</title>
+
+    <!-- Icon -->
+    <link rel="icon" type="image/jpeg" href="icon_cropped.png">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,7 +125,7 @@
 
             <!-- Nav CTA -->
             <div class="hidden md:block">
-                <button onclick="handleWaClick('Nav CTA')" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm px-5 py-2.5 rounded-full transition-all flex items-center gap-2 shadow-lg shadow-indigo-600/30">
+                <button onclick="handleWaClick('Nav CTA')" class="bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm px-5 py-2.5 rounded-full transition-all flex items-center gap-2 shadow-lg shadow-emerald-500/20">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
                     <span>Konsultasi</span>
                 </button>

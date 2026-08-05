@@ -1,485 +1,659 @@
 <!DOCTYPE html>
-
-<html lang="id">
-
+<html lang="id" class="scroll-smooth">
 <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Nexis Web Solutions - Website Profesional, Cepat &amp; Terjangkau</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
-    <script id="tailwind-config">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexis Web Solutions</title>
+
+    <!-- Icon -->
+    <link rel="icon" type="image/jpeg" href="icon_cropped.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
         tailwind.config = {
-            darkMode: "class",
             theme: {
                 extend: {
-                    "colors": {
-                        "inverse-primary": "#b8c4ff",
-                        "secondary-fixed": "#6bff8f",
-                        "on-error": "#ffffff",
-                        "error-container": "#ffdad6",
-                        "surface-dim": "#cbdbf5",
-                        "surface": "#f8f9ff",
-                        "outline": "#757684",
-                        "background": "#f8f9ff",
-                        "on-secondary": "#ffffff",
-                        "on-primary-fixed-variant": "#173bab",
-                        "error": "#ba1a1a",
-                        "surface-variant": "#d3e4fe",
-                        "on-primary-fixed": "#001453",
-                        "on-primary-container": "#a8b8ff",
-                        "tertiary-container": "#7f3500",
-                        "surface-container-low": "#eff4ff",
-                        "secondary": "#006e2f",
-                        "surface-tint": "#3755c3",
-                        "on-tertiary": "#ffffff",
-                        "secondary-container": "#6bff8f",
-                        "on-tertiary-fixed": "#341100",
-                        "surface-container": "#e5eeff",
-                        "tertiary": "#5b2400",
-                        "on-secondary-fixed-variant": "#005321",
-                        "primary": "#00288e",
-                        "primary-fixed-dim": "#b8c4ff",
-                        "outline-variant": "#c4c5d5",
-                        "secondary-fixed-dim": "#4ae176",
-                        "tertiary-fixed-dim": "#ffb690",
-                        "on-tertiary-container": "#ffa677",
-                        "on-surface-variant": "#444653",
-                        "primary-container": "#1e40af",
-                        "inverse-on-surface": "#eaf1ff",
-                        "surface-container-lowest": "#ffffff",
-                        "on-tertiary-fixed-variant": "#783200",
-                        "surface-container-highest": "#d3e4fe",
-                        "inverse-surface": "#213145",
-                        "on-background": "#0b1c30",
-                        "primary-fixed": "#dde1ff",
-                        "tertiary-fixed": "#ffdbca",
-                        "on-surface": "#0b1c30",
-                        "on-secondary-container": "#007432",
-                        "on-secondary-fixed": "#002109",
-                        "on-error-container": "#93000a",
-                        "surface-container-high": "#dce9ff",
-                        "surface-bright": "#f8f9ff",
-                        "on-primary": "#ffffff"
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
                     },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "spacing": {
-                        "stack-md": "16px",
-                        "unit": "8px",
-                        "stack-sm": "8px",
-                        "stack-lg": "32px",
-                        "section-gap": "80px",
-                        "margin-mobile": "20px",
-                        "container-max": "1280px",
-                        "gutter": "24px",
-                        "margin-desktop": "64px"
-                    },
-                    "fontFamily": {
-                        "headline-sm": ["Inter"],
-                        "display-lg-mobile": ["Inter"],
-                        "body-md": ["Inter"],
-                        "headline-md": ["Inter"],
-                        "body-lg": ["Inter"],
-                        "label-md": ["Inter"],
-                        "caption": ["Inter"],
-                        "display-lg": ["Inter"]
-                    },
-                    "fontSize": {
-                        "headline-sm": ["24px", {
-                            "lineHeight": "32px",
-                            "fontWeight": "600"
-                        }],
-                        "display-lg-mobile": ["32px", {
-                            "lineHeight": "40px",
-                            "letterSpacing": "-0.01em",
-                            "fontWeight": "700"
-                        }],
-                        "body-md": ["16px", {
-                            "lineHeight": "24px",
-                            "fontWeight": "400"
-                        }],
-                        "headline-md": ["30px", {
-                            "lineHeight": "38px",
-                            "letterSpacing": "-0.01em",
-                            "fontWeight": "600"
-                        }],
-                        "body-lg": ["18px", {
-                            "lineHeight": "28px",
-                            "fontWeight": "400"
-                        }],
-                        "label-md": ["14px", {
-                            "lineHeight": "20px",
-                            "letterSpacing": "0.05em",
-                            "fontWeight": "600"
-                        }],
-                        "caption": ["12px", {
-                            "lineHeight": "16px",
-                            "fontWeight": "400"
-                        }],
-                        "display-lg": ["48px", {
-                            "lineHeight": "56px",
-                            "letterSpacing": "-0.02em",
-                            "fontWeight": "700"
-                        }]
+                    colors: {
+                        darkBg: '#070a12',
+                        glassBg: 'rgba(255, 255, 255, 0.03)',
+                        glassBorder: 'rgba(255, 255, 255, 0.1)',
+                        accentPurple: '#4f46e5',
+                        accentBlue: '#06b6d4',
                     }
                 }
             }
         }
     </script>
+    
+    <!-- Custom Style Scrollbar & Glassmorphism -->
     <style>
         body {
-            font-family: 'Inter', sans-serif;
+            background-color: #070a12;
+            color: #f3f4f6;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
         }
 
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #070a12;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e1b4b;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #4f46e5;
+        }
+
+        /* Glassmorphism Effect */
         .glass-card {
-            background: rgba(255, 255, 255, 0.7);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: rgba(99, 102, 241, 0.4);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px -10px rgba(79, 70, 229, 0.3);
+        }
+
+        /* Ambient Glow Effect */
+        .glow-left {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(79,70,229,0.15) 0%, rgba(0,0,0,0) 70%);
+            top: -100px;
+            left: -150px;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .glow-right {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(6,182,212,0.12) 0%, rgba(0,0,0,0) 70%);
+            top: 400px;
+            right: -200px;
+            z-index: 0;
+            pointer-events: none;
         }
     </style>
 </head>
+<body class="relative">
 
-<body class="bg-background text-on-surface antialiased">
-    <!-- TopAppBar -->
-    <header class="bg-surface/80 backdrop-blur-md dark:bg-inverse-surface/80 fixed top-0 w-full z-50 border-b border-outline-variant/30 shadow-sm">
-        <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-            <div class="flex justify-start">
-                <a href="#"><img src="1.jpeg" class="h-16 w-auto object-contain mr-auto" style="border-radius: 35%;" alt=""></a>
-            </div>
-            <div class="flex items-center gap-2 cursor-pointer active:scale-95 transition-transform text-primary hover:bg-surface-variant/50 duration-200 p-2 rounded">
-                <span class="text-body-lg font-display-lg text-primary tracking-tight font-bold">Nexis Web Solutions</span>
-            </div>
-            <div class="flex gap-4">
-                <button class="font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary transition-colors duration-200">Konsultasi</button>
-            </div>
-        </div>
-    </header>
-    <main class="pt-[80px] pb-section-gap">
-        <!-- Hero Section -->
-        <section class="px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col items-center text-center relative overflow-hidden">
-            <div class="absolute inset-0 bg-gradient-to-br from-surface-container-low to-surface opacity-50 z-0"></div>
-            <div class="relative z-10 max-w-2xl space-y-stack-md mt-section-gap">
-                <h1 class="font-display-lg-mobile md:font-display-lg text-primary">Website Profesional untuk Bisnis Anda, Cepat &amp; Terjangkau</h1>
-                <p class="font-body-lg text-on-surface-variant">Solusi pembuatan website berkualitas tinggi yang membantu bisnis Anda tumbuh lebih cepat di era digital.</p>
-                <!-- EDITED: Tambahkan id="btn-hero-wa" -->
-                <button id="btn-hero-wa" class="mt-stack-lg bg-[#22C55E] text-white font-label-md px-6 py-3 rounded-full flex items-center gap-2 mx-auto hover:bg-[#16a34a] transition-all shadow-[0_4px_20px_rgba(34,197,94,0.3)] active:scale-95">
-                    <span class="material-symbols-outlined text-[20px]">chat</span>
-                    Konsultasi Gratis via WhatsApp
+    <!-- Ambient Glow BG -->
+    <div class="glow-left"></div>
+    <div class="glow-right"></div>
+
+    <!-- TopAppBar / Navigasi -->
+    <header class="fixed top-0 w-full z-50 bg-[#070a12]/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo & Brand Name -->
+            <a href="#" class="flex items-center gap-3">
+                <img src="1.jpeg" alt="Nexis Logo" class="h-10 w-10 object-cover rounded-xl border border-white/20">
+                <span class="text-xl font-bold tracking-tight text-white">Nexis <span class="text-indigo-400">Web</span></span>
+            </a>
+
+            <!-- Desktop Nav Menu -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                <a href="#about" class="hover:text-indigo-400 transition-colors">Tentang</a>
+                <a href="#services" class="hover:text-indigo-400 transition-colors">Layanan</a>
+                <a href="#process" class="hover:text-indigo-400 transition-colors">Proses</a>
+                <a href="#pricing" class="hover:text-indigo-400 transition-colors">Harga</a>
+                <a href="#portfolio" class="hover:text-indigo-400 transition-colors">Portofolio</a>
+                <a href="#faq" class="hover:text-indigo-400 transition-colors">FAQ</a>
+            </nav>
+
+            <!-- Nav CTA -->
+            <div class="hidden md:block">
+                <button onclick="handleWaClick('Nav CTA')" class="bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm px-5 py-2.5 rounded-full transition-all flex items-center gap-2 shadow-lg shadow-emerald-500/20">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Konsultasi</span>
                 </button>
             </div>
-        </section>
-        <!-- Tentang Agency -->
-        <section class="px-margin-mobile md:px-margin-desktop py-section-gap bg-surface-container-lowest">
-            <div class="max-w-3xl mx-auto text-center space-y-stack-md">
-                <h2 class="font-headline-md text-primary">Tentang Agency</h2>
-                <p class="font-body-md text-on-surface-variant leading-relaxed">Kami adalah Nexis Web Solutions, mitra digital terpercaya yang fokus menghadirkan solusi web inovatif. Kami membantu UMKM dan perusahaan besar membangun kehadiran online yang kuat dengan desain modern dan performa tinggi. Agensi kreatif, studio web, atau jasa custom web design. <br><br>Satu impresi pertama di dunia digital dapat menentukan keputusan calon pelanggan. Di tengah ketatnya persaingan internet, memiliki website yang biasa saja tidak lagi cukup. Bisnis membutuhkan kehadiran digital yang memikat secara visual sekaligus lancar saat digunakan. <br><br> Nexis Web Solutions lahir dari dedikasi untuk menjembatani estetika desain dan keandalan fungsionalitas. Kami memahami bahwa website yang sukses adalah kombinasi dari keindahan visual, kecepatan akses, dan kemudahan navigasi. Berfokus pada pendekatan yang berpusat pada pengguna (user-centric design), kami merancang setiap detail website untuk menyampaikan pesan merek Anda secara tepat dan memberikan pengalaman terbaik bagi setiap pengunjung.</p>
-            </div>
-        </section>
-        <!-- Layanan (Bento Grid Style) -->
-        <section class="px-margin-mobile md:px-margin-desktop py-section-gap">
-            <h2 class="font-headline-md text-primary text-center mb-stack-lg">Layanan Kami</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-container-max mx-auto">
-                <div class="glass-card p-stack-md rounded-xl hover:-translate-y-1 transition-transform duration-300 shadow-[0_4px_20px_rgba(30,64,175,0.08)]">
-                    <span class="material-symbols-outlined text-primary text-4xl mb-unit">web</span>
-                    <h3 class="font-headline-sm text-on-surface mb-unit">Landing Page</h3>
-                    <p class="font-body-md text-on-surface-variant">Satu halaman fokus konversi untuk kampanye atau produk spesifik.</p>
-                </div>
-                <div class="glass-card p-stack-md rounded-xl hover:-translate-y-1 transition-transform duration-300 shadow-[0_4px_20px_rgba(30,64,175,0.08)]">
-                    <span class="material-symbols-outlined text-primary text-4xl mb-unit">domain</span>
-                    <h3 class="font-headline-sm text-on-surface mb-unit">Company Profile</h3>
-                    <p class="font-body-md text-on-surface-variant">Representasi digital profesional untuk memperkuat branding perusahaan Anda.</p>
-                </div>
-                <div class="glass-card p-stack-md rounded-xl hover:-translate-y-1 transition-transform duration-300 shadow-[0_4px_20px_rgba(30,64,175,0.08)]">
-                    <span class="material-symbols-outlined text-primary text-4xl mb-unit">storefront</span>
-                    <h3 class="font-headline-sm text-on-surface mb-unit">Toko Online</h3>
-                    <p class="font-body-md text-on-surface-variant">Platform e-commerce lengkap dengan fitur manajemen produk dan pembayaran.</p>
-                </div>
-            </div>
-        </section>
-        <!-- Keunggulan -->
-        <section class="px-margin-mobile md:px-margin-desktop py-section-gap bg-surface-container-low">
-            <h2 class="font-headline-md text-primary text-center mb-stack-lg">Keunggulan Kami</h2>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter max-w-container-max mx-auto">
-                <div class="flex items-start gap-stack-sm p-4">
-                    <span class="material-symbols-outlined text-secondary text-2xl mt-1">check_circle</span>
-                    <div>
-                        <h4 class="font-headline-sm text-on-surface">Harga Terjangkau</h4>
-                        <p class="font-body-md text-on-surface-variant">Competitively priced for all business sizes.</p>
-                    </div>
-                </div>
-                <div class="flex items-start gap-stack-sm p-4">
-                    <span class="material-symbols-outlined text-secondary text-2xl mt-1">check_circle</span>
-                    <div>
-                        <h4 class="font-headline-sm text-on-surface">Proses Cepat</h4>
-                        <p class="font-body-md text-on-surface-variant">Fast turnaround time.</p>
-                    </div>
-                </div>
-                <div class="flex items-start gap-stack-sm p-4">
-                    <span class="material-symbols-outlined text-secondary text-2xl mt-1">check_circle</span>
-                    <div>
-                        <h4 class="font-headline-sm text-on-surface">Gratis Revisi</h4>
-                        <p class="font-body-md text-on-surface-variant">Flexibility to ensure satisfaction.</p>
-                    </div>
-                </div>
-                <div class="flex items-start gap-stack-sm p-4">
-                    <span class="material-symbols-outlined text-secondary text-2xl mt-1">check_circle</span>
-                    <div>
-                        <h4 class="font-headline-sm text-on-surface">Dukungan Purna Jual</h4>
-                        <p class="font-body-md text-on-surface-variant">Technical support after launch.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Paket Harga (UPDATED) -->
-        <section class="px-margin-mobile md:px-margin-desktop py-section-gap" id="pricing">
-            <div class="text-center mb-stack-lg">
-                <h2 class="font-headline-md text-primary">Paket Harga</h2>
-                <p class="font-body-md text-on-surface-variant mt-unit">Skema pembayaran fleksibel: DP 50% di awal.</p>
-            </div>
-            <div class="flex flex-col md:flex-row gap-gutter justify-center max-w-container-max mx-auto">
-                <!-- Basic Card -->
-                <div class="border border-outline-variant rounded-xl p-stack-lg bg-surface-container-lowest flex-1 shadow-sm hover:shadow-[0_4px_20px_rgba(30,64,175,0.08)] transition-shadow">
-                    <h3 class="font-headline-sm text-on-surface text-center">Basic</h3>
-                    <div class="text-center my-stack-md">
-                        <span class="font-display-lg-mobile md:font-display-lg text-primary">Rp 799.000</span>
-                    </div>
-                    <p class="font-body-md text-on-surface-variant text-center mb-stack-md">Cocok untuk personal/blog.</p>
-                    <ul class="space-y-stack-sm font-body-md text-on-surface mb-stack-lg">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> 1 Halaman</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Responsive</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Form Kontak</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Gratis Domain Lokal</li>
-                    </ul>
-                    <button class="btn-pricing-wa w-full border-2 border-primary text-primary font-label-md py-2 rounded-lg hover:bg-surface-variant transition-colors">Pilih Basic</button>
-                </div>
-                <!-- Standard Card (Highlighted) -->
-                <div class="border-2 border-primary rounded-xl p-stack-lg bg-surface-container-lowest flex-1 shadow-[0_4px_20px_rgba(30,64,175,0.08)] transform md:-translate-y-4 relative">
-                    <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white font-label-md px-4 py-1 rounded-full text-xs whitespace-nowrap">Paling Populer</div>
-                    <h3 class="font-headline-sm text-on-surface text-center">Standard</h3>
-                    <div class="text-center my-stack-md">
-                        <span class="font-display-lg-mobile md:font-display-lg text-primary">Rp 1.999.000</span>
-                    </div>
-                    <p class="font-body-md text-on-surface-variant text-center mb-stack-md">Untuk profil bisnis.</p>
-                    <ul class="space-y-stack-sm font-body-md text-on-surface mb-stack-lg">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> 5 Halaman</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> SEO Dasar</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> WhatsApp Button</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Gratis Hosting 1 Tahun</li>
-                    </ul>
-                    <button class="btn-pricing-wa w-full bg-primary text-white font-label-md py-2 rounded-lg hover:bg-primary-container transition-colors">Pilih Standard</button>
-                </div>
-                <!-- Premium Card -->
-                <div class="border border-outline-variant rounded-xl p-stack-lg bg-surface-container-lowest flex-1 shadow-sm hover:shadow-[0_4px_20px_rgba(30,64,175,0.08)] transition-shadow">
-                    <h3 class="font-headline-sm text-on-surface text-center">Premium</h3>
-                    <div class="text-center my-stack-md">
-                        <span class="font-display-lg-mobile md:font-display-lg text-primary">Rp 4.999.000</span>
-                    </div>
-                    <p class="font-body-md text-on-surface-variant text-center mb-stack-md">Untuk e-commerce &amp; enterprise.</p>
-                    <ul class="space-y-stack-sm font-body-md text-on-surface mb-stack-lg">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Unlimited Halaman</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Admin Panel</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Toko Online</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Maintenance 6 Bulan</li>
-                    </ul>
-                    <button class="btn-pricing-wa w-full border-2 border-primary text-primary font-label-md py-2 rounded-lg hover:bg-surface-variant transition-colors">Pilih Premium</button>
-                </div>
-            </div>
-            <!-- <p class="text-center font-body-md text-on-surface-variant mt-stack-lg">
-                Pembayaran dapat dilakukan dengan DP 50% sebelum pengerjaan dimulai.
-            </p> -->
-        </section>
-        <!-- Portofolio (Horizontal Scroll on Mobile) -->
-        <section class="px-margin-mobile md:px-margin-desktop py-section-gap bg-surface-container-low overflow-hidden">
-            <h2 class="font-headline-md text-primary text-center mb-stack-lg">Portofolio</h2>
-            <div class="flex overflow-x-auto pb-8 -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0 md:grid md:grid-cols-3 gap-gutter snap-x snap-mandatory hide-scrollbar">
-                <div class="min-w-[280px] md:min-w-0 snap-center bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/50">
-                    <div class="bg-cover bg-center w-full h-48" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSp7Cm1mM52k7auOpkPJXQuJuZHHGK7aqm0sB5imIjtvRDyQjuYkbJvx15wbayKmZujJtaPp_CkGMLlQnByGwwNqIdrdmPXfvsE5OKMlFCm4Z0LYKtdK3sDWk7RcLYDD3DYPHIEAabl8CHYPIRcor5ULpgSI2V7rvl0UO8ukvUL1qfh70-FQCodZsXXoiCSCOJno46FkFbNwj9O6apcl-vZp5Wl39IdTXcYR7U0iXTv_OSgTFmltni')"></div>
-                    <div class="p-stack-md">
-                        <h4 class="font-headline-sm text-on-surface">Situs E-commerce Fashion 'GayaKita'</h4>
-                    </div>
-                </div>
-                <div class="min-w-[280px] md:min-w-0 snap-center bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/50">
-                    <div class="bg-cover bg-center w-full h-48" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDo9OihJ2evsDl28uTetRe8seP8uhAzIZ03X2t4FL25cJQ114b91v6zhYahYK7ykyUu_VHSyJD1GBUklH3QSj3-bZrJ0veFq37LKMfo1q4yn9dewMkoWU3IfWrmtdEe_Ee2JFtu6wtAY15bIGr7aAnAPXUCwYFvYNXuvhnHOBpVqEwn5T2hJzigPhTt-in55nczNkK2qC_tJJhpESawhBwQUZaRFvrqLQITF0Z5KPyFWTMyWfOs0_sR')"></div>
-                    <div class="p-stack-md">
-                        <h4 class="font-headline-sm text-on-surface">Company Profile 'Artha Logistics'</h4>
-                    </div>
-                </div>
-                <div class="min-w-[280px] md:min-w-0 snap-center bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/50">
-                    <div class="bg-cover bg-center w-full h-48" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVYFS1-r7QaB-RM5WKevQZQwneb19TZUmvMqfe85tpuhXFajQGGN3IBnhMzuIrGt6Tj3FErPZsDDdO3Sra_Uah-7Wp0ruom8WK6cilDYZSGiTQYPNS9EmGs5BtwFNuiHAxWHFf06M6dmzOMplRLkKvru4lmjK3_4dP0OiRyy_C3pgnjUgnQxvh7pFRgCu4lmxAoE4MlAE5hbBTXgwgjBZZAs6tbS1Qch67jyojyIcoOnqhSCRD4AVe')"></div>
-                    <div class="p-stack-md">
-                        <h4 class="font-headline-sm text-on-surface">Landing Page Event 'TechConference 2026'</h4>
-                    </div>
-                </div>
-            </div>
-            <style>
-                .hide-scrollbar::-webkit-scrollbar {
-                    display: none;
-                }
 
-                .hide-scrollbar {
-                    -ms-overflow-style: none;
-                    scrollbar-width: none;
-                }
-            </style>
-        </section>
-        <!-- Testimoni -->
-        <section class="px-margin-mobile md:px-margin-desktop py-section-gap">
-            <div class="text-center mb-stack-lg max-w-2xl mx-auto space-y-2">
-                <h2 class="font-headline-md text-primary">Apa Kata Klien Kami</h2>
-                <p class="font-body-md text-on-surface-variant">Kisah sukses dari bisnis yang tumbuh bersama Nexis Web
-                    Solutions.</p>
+            <!-- Mobile Hamburger -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-300 focus:outline-none text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0a0f1d] border-b border-white/10 px-6 py-4 flex-col gap-4 text-sm text-gray-300">
+            <a href="#about" class="mobile-link">Tentang</a>
+            <a href="#services" class="mobile-link">Layanan</a>
+            <a href="#process" class="mobile-link">Proses</a>
+            <a href="#pricing" class="mobile-link">Harga</a>
+            <a href="#portfolio" class="mobile-link">Portofolio</a>
+            <a href="#faq" class="mobile-link">FAQ</a>
+            <button onclick="handleWaClick('Mobile Menu CTA')" class="bg-indigo-600 text-white font-semibold py-2.5 rounded-xl flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i> Konsultasi WhatsApp
+            </button>
+        </div>
+    </header>
+
+    <main class="relative z-10 pt-28">
+
+        <!-- Hero Section -->
+        <section class="max-w-7xl mx-auto px-6 py-16 text-center flex flex-col items-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-indigo-300 text-xs font-semibold uppercase tracking-wider mb-8">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                Studio Rekayasa Perangkat Lunak & Web
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white max-w-4xl leading-tight mb-6">
+                Bridging Ideas into <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">High-Performing</span> Digital Experiences.
+            </h1>
+            
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mb-10 leading-relaxed">
+                Solusi rekayasa website dan aplikasi web yang dirancang khusus untuk kecepatan tinggi, keamanan tingkat enterprise, dan akselerasi pertumbuhan bisnis (ROI-driven).
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                <button onclick="handleWaClick('Hero Section')" class="bg-emerald-500 hover:bg-emerald-400 text-gray-950 font-bold px-8 py-4 rounded-full transition-all flex items-center justify-center gap-3 shadow-lg shadow-emerald-500/20">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Konsultasi Gratis via WhatsApp</span>
+                </button>
+                <a href="#pricing" class="glass-card hover:bg-white/5 text-white font-semibold px-8 py-4 rounded-full transition-all flex items-center justify-center">
+                    Lihat Paket Harga
+                </a>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-container-max mx-auto">
-                <!-- Card 1 -->
-                <div
-                    class="bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant shadow-sm relative flex flex-col justify-between hover:shadow-md transition-shadow">
-                    <div>
-                        <span class="material-symbols-outlined text-primary/30 text-4xl mb-2">format_quote</span>
-                        <p class="font-body-md text-on-surface-variant italic mb-stack-md leading-relaxed">
-                            "Situs e-commerce dari Nexis bikin proses checkout customer kami jauh lebih mulus.
-                            Peningkatan penjualan naik 35% di bulan pertama launching!"
-                        </p>
-                    </div>
-                    <div class="border-t border-outline-variant/40 pt-4 mt-auto">
-                        <p class="font-headline-sm text-sm text-on-surface">Hendra Wijaya</p>
-                        <p class="font-caption text-on-surface-variant">Founder GayaKita Fashion</p>
-                    </div>
+            <!-- Metrik Performa (Animated Counter) -->
+            <div id="stats-section" class="grid grid-cols-2 md:grid-cols-4 gap-6 w-full max-w-5xl mt-20">
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="text-3xl md:text-4xl font-extrabold text-indigo-400 mb-1"><span class="counter" data-target="100">0</span>%</div>
+                    <div class="text-xs md:text-sm text-gray-400">Kode Error-Free & Responsif</div>
                 </div>
-
-                <!-- Card 2 -->
-                <div
-                    class="bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant shadow-sm relative flex flex-col justify-between hover:shadow-md transition-shadow">
-                    <div>
-                        <span class="material-symbols-outlined text-primary/30 text-4xl mb-2">format_quote</span>
-                        <p class="font-body-md text-on-surface-variant italic mb-stack-md leading-relaxed">
-                            "Redesign company profile oleh tim Nexis bikin citra perusahaan kami makin kredibel di mata
-                            klien B2B. Pengerjaannya transparan dan tepat waktu!"
-                        </p>
-                    </div>
-                    <div class="border-t border-outline-variant/40 pt-4 mt-auto">
-                        <p class="font-headline-sm text-sm text-on-surface">Sari Amalia</p>
-                        <p class="font-caption text-on-surface-variant">Marketing Lead Artha Logistics</p>
-                    </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="text-3xl md:text-4xl font-extrabold text-cyan-400 mb-1">&lt; <span class="counter" data-target="1.5" data-decimal="true">0</span>s</div>
+                    <div class="text-xs md:text-sm text-gray-400">Rata-Rata Kecepatan Muat</div>
                 </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="text-3xl md:text-4xl font-extrabold text-indigo-400 mb-1"><span class="counter" data-target="100">0</span>+</div>
+                    <div class="text-xs md:text-sm text-gray-400">Website Rilis Resmi</div>
+                </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="text-3xl md:text-4xl font-extrabold text-emerald-400 mb-1">24/7</div>
+                    <div class="text-xs md:text-sm text-gray-400">Dukungan & Pemantauan</div>
+                </div>
+            </div>
+        </section>
 
-                <!-- Card 3 -->
-                <div
-                    class="bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant shadow-sm relative flex flex-col justify-between hover:shadow-md transition-shadow">
-                    <div>
-                        <span class="material-symbols-outlined text-primary/30 text-4xl mb-2">format_quote</span>
-                        <p class="font-body-md text-on-surface-variant italic mb-stack-md leading-relaxed">
-                            "Landing page event kami konversinya tinggi sekali. Fitur integrasi pendaftarannya lancar
-                            meski dikunjungi ribuan orang bersamaan. Support-nya top!"
-                        </p>
-                    </div>
-                    <div class="border-t border-outline-variant/40 pt-4 mt-auto">
-                        <p class="font-headline-sm text-sm text-on-surface">Reza Pratama</p>
-                        <p class="font-caption text-on-surface-variant">Project Lead TechConference</p>
+        <!-- Tentang Agency & Alternatif Brand Nama -->
+        <section id="about" class="max-w-7xl mx-auto px-6 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Filosofi & Dedikasi Nexis Web Solutions</h2>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Satu impresi pertama di dunia digital menentukan kredibilitas bisnis Anda. Di Nexis Web Solutions, kami menggabungkan estetika visual tingkat tinggi dengan arsitektur sistem yang andal.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed">
+                        Pendekatan *user-centric* kami memastikan setiap piksel dirancang untuk konversi, performa, dan navigasi yang lancar tanpa kompromi.
+                    </p>
+                </div>
+                
+                <!-- Grid Alternatif Brand Nama -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-xl font-bold text-indigo-300 mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-lightbulb"></i> Alternatif Eksplorasi Brand
+                    </h3>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-white/5">
+                            <div class="font-bold text-white text-sm">Nava Webworks / Studio</div>
+                            <div class="text-xs text-gray-400 mt-1">Sanskerta/Ibrani: Baru, segar, dan indah.</div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-white/5">
+                            <div class="font-bold text-white text-sm">Svara Digital</div>
+                            <div class="text-xs text-gray-400 mt-1">Harmonis, elegan & fokus UX intuitif.</div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-white/5">
+                            <div class="font-bold text-white text-sm">Karisma Tech</div>
+                            <div class="text-xs text-gray-400 mt-1">Daya tarik visual & daya saing kuat.</div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-white/5">
+                            <div class="font-bold text-white text-sm">Lumina Code</div>
+                            <div class="text-xs text-gray-400 mt-1">Lumen: Ide terang & rekayasa jernih.</div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!-- CTA Penutup -->
-        <section class="px-margin-mobile md:px-margin-desktop py-section-gap bg-primary text-on-primary text-center rounded-2xl mx-margin-mobile md:mx-margin-desktop max-w-container-max lg:mx-auto">
-            <h2 class="font-headline-md mb-stack-md">Siap punya website?</h2>
-            <!-- EDITED: Tambahkan id="btn-cta-wa" -->
-            <button id="btn-cta-wa" class="bg-white text-primary font-label-md px-8 py-3 rounded-full hover:bg-surface-container-low transition-colors shadow-sm active:scale-95">Hubungi kami sekarang</button>
+
+        <!-- Layanan Utama (4 Pilar Spesialisasi) -->
+        <section id="services" class="max-w-7xl mx-auto px-6 py-20">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">4 Pilar Layanan Utama</h2>
+                <p class="text-gray-400">Spesialisasi rekayasa digital lengkap untuk segala skala kebutuhan bisnis.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="w-12 h-12 rounded-2xl bg-indigo-600/20 text-indigo-400 flex items-center justify-center text-xl font-bold mb-6">01</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Web Development</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Company Profile, High-Converting Landing Page, dan Toko Online (E-Commerce) responsif.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="w-12 h-12 rounded-2xl bg-cyan-600/20 text-cyan-400 flex items-center justify-center text-xl font-bold mb-6">02</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Custom Web App</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Sistem POS/Kasir Online, Dashboard CRM internal, serta integrasi REST API & Webhook.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="w-12 h-12 rounded-2xl bg-purple-600/20 text-purple-400 flex items-center justify-center text-xl font-bold mb-6">03</div>
+                    <h3 class="text-xl font-bold text-white mb-3">UI/UX Design</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Wireframing, High-Fidelity Prototyping, User Journey Optimization, dan Redesign Website.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center text-xl font-bold mb-6">04</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Support & Care</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Maintenance rutin, Backup berkala, Optimasi SEO & Kecepatan, serta Pengelolaan Hosting/Domain.</p>
+                </div>
+            </div>
         </section>
+
+        <!-- Metodologi Kerja (4 Langkah) -->
+        <section id="process" class="max-w-7xl mx-auto px-6 py-20">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Metodologi Kerja</h2>
+                <p class="text-gray-400">Proses terstruktur untuk menjamin kepastian kualitas dan ketepatan waktu.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5">
+                    <i class="fa-solid fa-comments text-2xl text-indigo-400 mb-4"></i>
+                    <div class="text-xs text-indigo-300 font-semibold uppercase mb-1">Langkah 01</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Konsultasi & Brief</h4>
+                    <p class="text-gray-400 text-xs">Menganalisis kebutuhan bisnis, target audiens, dan spesifikasi fitur.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5">
+                    <i class="fa-solid fa-compass-drafting text-2xl text-cyan-400 mb-4"></i>
+                    <div class="text-xs text-cyan-300 font-semibold uppercase mb-1">Langkah 02</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Perancangan UI/UX</h4>
+                    <p class="text-gray-400 text-xs">Membuat maket visual modern dan alur pengguna yang intuitif.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5">
+                    <i class="fa-solid fa-code text-2xl text-purple-400 mb-4"></i>
+                    <div class="text-xs text-purple-300 font-semibold uppercase mb-1">Langkah 03</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Pengembangan Kode</h4>
+                    <p class="text-gray-400 text-xs">Pengkodean standar tinggi, bersih, cepat, dan aman.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5">
+                    <i class="fa-solid fa-rocket text-2xl text-emerald-400 mb-4"></i>
+                    <div class="text-xs text-emerald-300 font-semibold uppercase mb-1">Langkah 04</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Peluncuran & Garansi</h4>
+                    <p class="text-gray-400 text-xs">Pengujian akhir, peluncuran server, dan dukungan purna jual.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Paket & Estimasi Harga -->
+        <section id="pricing" class="max-w-7xl mx-auto px-6 py-20">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Paket & Estimasi Investasi</h2>
+                <p class="text-gray-400">Transparan, tanpa biaya tersembunyi. Pembayaran fleksibel dengan DP 50%.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+                <!-- Paket Basic -->
+                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gray-400">Paket 01</span>
+                        <h3 class="text-2xl font-bold text-white mt-1 mb-2">Basic / Starter</h3>
+                        <p class="text-xs text-gray-400 mb-6">UMKM, freelancer, portofolio pribadi, atau bisnis baru.</p>
+                        <div class="text-3xl font-extrabold text-white mb-6">Rp 1.500K <span class="text-xs font-normal text-gray-400">- 2.500K</span></div>
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Landing Page (1-3 Halaman)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Desain Responsif Mobile/Desktop</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Gratis Domain (.com/.id) & Hosting 1 Thn</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Integrasi WA & Media Sosial</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Form Kontak Direct</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Optimasi SEO Dasar</li>
+                        </ul>
+                    </div>
+                    <button onclick="handleWaClick('Paket Basic / Starter')" class="w-full glass-card hover:bg-white/10 text-white font-semibold py-3.5 rounded-2xl transition-all">
+                        Pilih Paket Basic
+                    </button>
+                </div>
+
+                <!-- Paket Business (Highlighted) -->
+                <div class="glass-card p-8 rounded-3xl border-2 border-indigo-500 relative flex flex-col justify-between shadow-2xl shadow-indigo-600/20">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-indigo-600 text-white text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider">
+                        Paling Populer
+                    </div>
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-indigo-300">Paket 02</span>
+                        <h3 class="text-2xl font-bold text-white mt-1 mb-2">Business / Pro</h3>
+                        <p class="text-xs text-gray-400 mb-6">Perusahaan B2B, studio kreatif, agensi & katalog online.</p>
+                        <div class="text-3xl font-extrabold text-indigo-400 mb-6">Rp 3.500K <span class="text-xs font-normal text-gray-400">- 6.000K</span></div>
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Semua Fitur Paket Basic</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Hingga 7-10 Halaman Lengkap</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Desain Custom UI/UX Branding</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Fitur Blog / Artikel SEO</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Optimasi Kecepatan & Speed Index</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Google Maps, Analytics & Console</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Panduan Pengelolaan Konten</li>
+                        </ul>
+                    </div>
+                    <button onclick="handleWaClick('Paket Business / Professional')" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-3.5 rounded-2xl transition-all shadow-lg shadow-indigo-600/30">
+                        Pilih Paket Business
+                    </button>
+                </div>
+
+                <!-- Paket Enterprise -->
+                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gray-400">Paket 03</span>
+                        <h3 class="text-2xl font-bold text-white mt-1 mb-2">Enterprise / Custom</h3>
+                        <p class="text-xs text-gray-400 mb-6">Toko online skala besar, korporasi, startup & web app.</p>
+                        <div class="text-3xl font-extrabold text-white mb-6">Mulai Rp 8.000K+</div>
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Semua Fitur Business</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Halaman Unlimited</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> E-Commerce & Hitung Ongkir Otomatis</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Payment Gateway (Midtrans/Xendit)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Advanced Security & Auto-Backup</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Admin Panel Custom & Priority Support</li>
+                        </ul>
+                    </div>
+                    <button onclick="handleWaClick('Paket Enterprise / Custom')" class="w-full glass-card hover:bg-white/10 text-white font-semibold py-3.5 rounded-2xl transition-all">
+                        Pilih Paket Enterprise
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portofolio Interaktif (18 Items) -->
+        <section id="portfolio" class="max-w-7xl mx-auto px-6 py-20">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Portofolio Proyek</h2>
+                <p class="text-gray-400">Eksplorasi hasil rekayasa desain dan pengembangan website kami.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12">
+                <button onclick="filterPortfolio('all')" class="port-filter-btn active bg-indigo-600 text-white text-xs font-semibold px-5 py-2.5 rounded-full transition-all">Semua (18)</button>
+                <button onclick="filterPortfolio('ecommerce')" class="port-filter-btn glass-card text-gray-300 text-xs font-semibold px-5 py-2.5 rounded-full transition-all">E-Commerce (6)</button>
+                <button onclick="filterPortfolio('company')" class="port-filter-btn glass-card text-gray-300 text-xs font-semibold px-5 py-2.5 rounded-full transition-all">Company Profile (6)</button>
+                <button onclick="filterPortfolio('landing')" class="port-filter-btn glass-card text-gray-300 text-xs font-semibold px-5 py-2.5 rounded-full transition-all">Landing Page (6)</button>
+            </div>
+
+            <!-- Grid Items -->
+            <div id="portfolio-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Javascript will inject 18 portfolio cards here -->
+            </div>
+        </section>
+
+        <!-- Testimoni Klien & FAQ -->
+        <section id="faq" class="max-w-7xl mx-auto px-6 py-20">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Testimoni -->
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-8">Ulasan & Kredibilitas</h2>
+                    <div class="space-y-6">
+                        <div class="glass-card p-6 rounded-2xl">
+                            <p class="text-gray-300 text-sm italic mb-4">"Penjualan toko online kami melonjak berkat sistem checkout yang ringan dan integrasi payment gateway yang tanpa kendala dari Nexis."</p>
+                            <div class="font-bold text-white text-sm">Hendra Wijaya</div>
+                            <div class="text-xs text-gray-400">Founder GayaKita Fashion</div>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl">
+                            <p class="text-gray-300 text-sm italic mb-4">"Citra B2B perusahaan kami meningkat pesat setelah redesign company profile. Tampilan Dark Luxury-nya sangat elegan."</p>
+                            <div class="font-bold text-white text-sm">Sari Amalia</div>
+                            <div class="text-xs text-gray-400">Marketing Lead Artha Logistics</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Accordion -->
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-8">Pertanyaan Umum (FAQ)</h2>
+                    <div class="space-y-4">
+                        <div class="glass-card rounded-2xl p-6 cursor-pointer faq-item" onclick="toggleFaq(this)">
+                            <div class="flex justify-between items-center font-semibold text-white">
+                                <span>Berapa lama waktu pengerjaan website?</span>
+                                <i class="fa-solid fa-chevron-down text-indigo-400 transition-transform"></i>
+                            </div>
+                            <p class="text-gray-400 text-sm mt-3 hidden">Untuk Landing Page berkisar 3-5 hari kerja. Paket Business 7-14 hari kerja, dan Enterprise disesuaikan dengan kompleksitas fitur custom.</p>
+                        </div>
+                        <div class="glass-card rounded-2xl p-6 cursor-pointer faq-item" onclick="toggleFaq(this)">
+                            <div class="flex justify-between items-center font-semibold text-white">
+                                <span>Apakah domain dan hosting sudah gratis?</span>
+                                <i class="fa-solid fa-chevron-down text-indigo-400 transition-transform"></i>
+                            </div>
+                            <p class="text-gray-400 text-sm mt-3 hidden">Ya, seluruh paket pengembangan sudah mencakup gratis pendaftaran domain (.com/.id) serta hosting server performa tinggi selama 1 tahun pertama.</p>
+                        </div>
+                        <div class="glass-card rounded-2xl p-6 cursor-pointer faq-item" onclick="toggleFaq(this)">
+                            <div class="flex justify-between items-center font-semibold text-white">
+                                <span>Apakah saya bisa memperbarui konten sendiri?</span>
+                                <i class="fa-solid fa-chevron-down text-indigo-400 transition-transform"></i>
+                            </div>
+                            <p class="text-gray-400 text-sm mt-3 hidden">Tentu. Kami menyediakan Admin Panel intuitif dan memberikan sesi panduan pelatihan agar tim Anda dapat mengelola konten dengan mudah.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner CTA Penutup -->
+        <section class="max-w-7xl mx-auto px-6 py-16">
+            <div class="glass-card p-10 md:p-16 rounded-3xl text-center relative overflow-hidden border border-indigo-500/30">
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6">Siap Mentransformasi Kehadiran Digital Anda?</h2>
+                    <p class="text-gray-300 max-w-xl mx-auto mb-8 text-sm md:text-base">Konsultasikan ide proyek Anda secara gratis bersama tim ahli rekayasa web kami sekarang.</p>
+                    <button onclick="handleWaClick('Banner CTA Penutup')" class="bg-emerald-500 hover:bg-emerald-400 text-gray-950 font-bold px-8 py-4 rounded-full transition-all inline-flex items-center gap-3 shadow-xl shadow-emerald-500/20">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Mulai Konsultasi Gratis</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
     </main>
+
     <!-- Footer -->
-    <footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full py-stack-lg">
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-            <div class="md:col-span-2 space-y-unit">
-                <span class="font-headline-sm text-headline-sm text-surface-container-lowest block mb-4">Nexis Web Solutions</span>
-                <p class="text-surface-variant/80 font-body-md text-body-md">Mitra digital terpercaya untuk membangun kehadiran online bisnis Anda.</p>
-                <div class="flex flex-col gap-2 mt-4 text-surface-variant/80 font-body-md">
-                    <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> nexweb@solution.com</span>
-                    <div class="ratio ratio-4x3 rounded shadow-sm overflow-hidden">
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.036431450418!2d106.92124267586715!3d-6.125799860066582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a200f48b528b1%3A0x76f0b97c23e8b33d!2sPPKD%20Jakarta%20Utara!5e0!3m2!1sid!2sid!4v1783397442826!5m2!1sid!2sid"
-                            style="border:0;" allowfullscreen="" loading="lazy">
-                        </iframe>
-                    </div>
+    <footer class="border-t border-white/10 bg-[#04060c] pt-16 pb-12 text-sm text-gray-400 relative z-10">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10 mb-12">
+            <div class="md:col-span-2 space-y-4">
+                <div class="flex items-center gap-3">
+                    <img src="1.jpeg" alt="Nexis Logo" class="h-8 w-8 rounded-lg object-cover">
+                    <span class="text-lg font-bold text-white">Nexis Web Solutions</span>
                 </div>
+                <p class="text-xs text-gray-400 leading-relaxed max-w-sm">
+                    Studio rekayasa perangkat lunak dan web. Terdepan dalam menghadirkan platform digital berkinerja tinggi, aman, dan berorientasi ROI.
+                </p>
             </div>
             <div>
-                <!-- <h4 class="font-label-md text-surface-container-lowest mb-4 font-bold">Layanan</h4>
-                <ul class="space-y-2">
-                    <li class="text-surface-variant/80 hover:text-surface-bright cursor-pointer hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md">Landing Page</li>
-                    <li class="text-surface-variant/80 hover:text-surface-bright cursor-pointer hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md">Company Profile</li>
-                    <li class="text-surface-variant/80 hover:text-surface-bright cursor-pointer hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md">Toko Online</li>
-                </ul> -->
+                <h4 class="text-white font-bold mb-4">Navigasi</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#about" class="hover:text-indigo-400 transition-colors">Tentang Kami</a></li>
+                    <li><a href="#services" class="hover:text-indigo-400 transition-colors">Layanan Utama</a></li>
+                    <li><a href="#pricing" class="hover:text-indigo-400 transition-colors">Estimasi Harga</a></li>
+                    <li><a href="#portfolio" class="hover:text-indigo-400 transition-colors">Portofolio</a></li>
+                </ul>
             </div>
             <div>
-                <h4 class="font-label-md text-surface-container-lowest mb-4 font-bold">Tautan</h4>
-                <ul class="space-y-2">
-                    <!-- EDITED: Tambahkan id="link-footer-wa" -->
-                    <li id="link-footer-wa" class="text-surface-variant/80 hover:text-surface-bright cursor-pointer hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md">WhatsApp</li>
-                    <!-- <li class="text-surface-variant/80 hover:text-surface-bright cursor-pointer hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md">Email</li> -->
-                    <li class="text-surface-variant/80 hover:text-surface-bright cursor-pointer hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md"><a href="https://maps.app.goo.gl/a6PfhmRjQw8oWnRi8">Location</a></li>
-                    <!-- <li class="text-surface-variant/80 hover:text-surface-bright cursor-pointer hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md">Services</li>
-                    <li class="text-surface-variant/80 hover:text-surface-bright cursor-pointer hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md">Portfolio</li> -->
+                <h4 class="text-white font-bold mb-4">Kontak & Lokasi</h4>
+                <ul class="space-y-2 text-xs">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-indigo-400"></i> nexweb@solution.com</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-indigo-400"></i> Jakarta Utara, Indonesia</li>
                 </ul>
             </div>
         </div>
-        <div class="mt-stack-lg border-t border-surface-variant/20 pt-stack-md text-center">
-            <p class="text-primary-fixed dark:text-primary font-body-md text-body-md text-sm opacity-70">© 2026 Nexis Web Solutions. All rights reserved.</p>
+        <div class="max-w-7xl mx-auto px-6 border-t border-white/5 pt-6 text-center text-xs text-gray-500">
+            © 2026 Nexis Web Solutions. All rights reserved.
         </div>
     </footer>
 
-    <!-- WHATSAPP ROTATOR SCRIPT -->
+    <!-- Floating Action Button (FAB) WhatsApp Melayang -->
+    <button onclick="handleWaClick('FAB Floating WA')" class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-400 text-gray-950 w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-2xl shadow-emerald-500/50 transition-all hover:scale-110 active:scale-95">
+        <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <!-- LOGIKA JAVASCRIPT SYSTEM -->
     <script>
-    document.addEventListener('DOMContentLoaded', () => {
-        // 1. GANTI NOMOR DI BAWAH INI DENGAN NOMOR WHATSAPP CS ANDA (Format: 62xxx tanpa + atau 0)
+        // 1. ROTATOR CS WHATSAPP & PESAN DINAMIS
         const csNumbers = [
-            '62895332351824', // CS 1
-            '6285155161156',  // CS 3
-            '6285714509894' // CS 2
+            '62895332351824',
+            '6285155161156',
+            '6285714509894'
         ];
 
-        // 2. Template pesan otomatis (Ganti sesuai kebutuhan)
-        const pesan = encodeURIComponent('Halo Nexis Web Solutions, saya tertarik dengan layanan pembuatan website.');
-
-        // 3. Fungsi Rotator Acak (Random)
-        function openWhatsApp() {
-            // Pilih nomor secara acak dari array
+        function handleWaClick(packageName = '') {
             const randomIndex = Math.floor(Math.random() * csNumbers.length);
-            const selectedNumber = csNumbers[randomIndex];
+            const selectedCs = csNumbers[randomIndex];
             
-            // Buat URL WhatsApp
-            const waUrl = `https://wa.me/${selectedNumber}?text=${pesan}`;
+            let messageText = 'Halo Nexis Web Solutions, saya ingin berkonsultasi mengenai pembuatan website.';
+            if (packageName) {
+                messageText = `Halo Nexis Web Solutions, saya tertarik dengan info [${packageName}]. Mohon bantuan detailnya.`;
+            }
             
-            // Buka di tab baru
+            const encodedMessage = encodeURIComponent(messageText);
+            const waUrl = `https://wa.me/${selectedCs}?text=${encodedMessage}`;
             window.open(waUrl, '_blank');
         }
 
-        // 4. Targetkan semua tombol dan beri event listener
-        const targets = [
-            document.getElementById('btn-hero-wa'),
-            document.getElementById('btn-cta-wa'),
-            document.getElementById('link-footer-wa'),
-            ...document.querySelectorAll('.btn-pricing-wa') // Menargetkan semua tombol pricing
+        // 2. HAMBURGER MENU TOGGLE
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+            });
+        });
+
+        // 3. ANIMATED COUNTER ON SCROLL (Intersection Observer)
+        const observerOptions = { threshold: 0.5 };
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.counter');
+                    counters.forEach(counter => {
+                        const target = parseFloat(counter.getAttribute('data-target'));
+                        const isDecimal = counter.getAttribute('data-decimal') === 'true';
+                        let current = 0;
+                        const increment = target / 50;
+
+                        const updateCounter = () => {
+                            current += increment;
+                            if (current < target) {
+                                counter.innerText = isDecimal ? current.toFixed(1) : Math.ceil(current);
+                                setTimeout(updateCounter, 30);
+                            } else {
+                                counter.innerText = isDecimal ? target.toFixed(1) : target;
+                            }
+                        };
+                        updateCounter();
+                    });
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        const statsSection = document.getElementById('stats-section');
+        if (statsSection) observer.observe(statsSection);
+
+        // 4. DATA PORTOFOLIO INTERAKTIF (18 Items dengan Direct Unsplash URL)
+        const portfolioData = [
+            // E-Commerce (6)
+            { id: 1, title: 'Fashion Hub Marketplace', cat: 'ecommerce', img: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&auto=format&fit=crop&q=80' },
+            { id: 2, title: 'Tech Gadget Store', cat: 'ecommerce', img: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80' },
+            { id: 3, title: 'Organic Grocery Shop', cat: 'ecommerce', img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&auto=format&fit=crop&q=80' },
+            { id: 4, title: 'Luxury Watch Boutique', cat: 'ecommerce', img: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80' },
+            { id: 5, title: 'Sneaker Head Outlet', cat: 'ecommerce', img: 'https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&auto=format&fit=crop&q=80' },
+            { id: 6, title: 'Handcraft Furniture Store', cat: 'ecommerce', img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80' },
+
+            // Company Profile (6)
+            { id: 7, title: 'Artha Logistics Group', cat: 'company', img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop&q=80' },
+            { id: 8, title: 'NexGen Fintech Corporate', cat: 'company', img: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&auto=format&fit=crop&q=80' },
+            { id: 9, title: 'Vanguard Law Firm', cat: 'company', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&auto=format&fit=crop&q=80' },
+            { id: 10, title: 'Apex Architecture Studio', cat: 'company', img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&auto=format&fit=crop&q=80' },
+            { id: 11, title: 'BioHealth Pharma Profile', cat: 'company', img: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600&auto=format&fit=crop&q=80' },
+            { id: 12, title: 'Skyline Real Estate Corporate', cat: 'company', img: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&auto=format&fit=crop&q=80' },
+
+            // Landing Page (6)
+            { id: 13, title: 'TechConference 2026 Summit', cat: 'landing', img: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&auto=format&fit=crop&q=80' },
+            { id: 14, title: 'SaaS Mobile App Showcase', cat: 'landing', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80' },
+            { id: 15, title: 'Fitness Masterclass Campaign', cat: 'landing', img: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=600&auto=format&fit=crop&q=80' },
+            { id: 16, title: 'Webinar Series Lead Gen', cat: 'landing', img: 'https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600&auto=format&fit=crop&q=80' },
+            { id: 17, title: 'Crypto Wallet Launchpad', cat: 'landing', img: 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80' },
+            { id: 18, title: 'AI Automation Product Pre-Order', cat: 'landing', img: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=80' }
         ];
 
-        // 5. Pasang fungsi klik
-        targets.forEach(el => {
-            if (el) {
-                el.style.cursor = 'pointer';
-                el.addEventListener('click', (e) => {
-                    e.preventDefault(); // Mencegah reload halaman
-                    openWhatsApp();
-                });
-            }
-        });
-    });
+        function renderPortfolio(filter = 'all') {
+            const grid = document.getElementById('portfolio-grid');
+            grid.innerHTML = '';
+
+            const filtered = filter === 'all' ? portfolioData : portfolioData.filter(item => item.cat === filter);
+
+            filtered.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'glass-card rounded-2xl overflow-hidden group';
+                card.innerHTML = `
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#070a12] via-transparent to-transparent opacity-80"></div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full">${item.cat}</span>
+                        <h4 class="font-bold text-white text-base mt-2">${item.title}</h4>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterPortfolio(category) {
+            document.querySelectorAll('.port-filter-btn').forEach(btn => {
+                btn.classList.remove('bg-indigo-600', 'text-white');
+                btn.classList.add('glass-card', 'text-gray-300');
+            });
+            event.target.classList.remove('glass-card', 'text-gray-300');
+            event.target.classList.add('bg-indigo-600', 'text-white');
+
+            renderPortfolio(category);
+        }
+
+        // Render portofolio awal
+        renderPortfolio('all');
+
+        // 5. FAQ TOGGLE
+        function toggleFaq(element) {
+            const answer = element.querySelector('p');
+            const icon = element.querySelector('i');
+            
+            answer.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
     </script>
 </body>
-
 </html>
